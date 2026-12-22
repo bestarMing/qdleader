@@ -12,3 +12,12 @@ requestAnimationFrame 是一个用于在下一次浏览器重绘之前执行指�
 调用时机：requestIdleCallback 的回调函数会在浏览器空闲时执行，即在浏览器没有其他任务需要执行时，会尽快执行注册的回调函数。
 
 用途：requestIdleCallback 适用于执行一些低优先级的任务，如执行分析、预加载资源、后台数据同步等。
+
+支持率： 95%（Chrome 47+、Edge 79+）
+场景： 埋点、预加载、长计算零阻塞
+```javascript
+requestIdleCallback(() => {
+  // 在主线程空闲时执行
+});
+``` 
+```

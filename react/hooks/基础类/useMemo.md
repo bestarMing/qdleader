@@ -5,7 +5,7 @@
 
 更新虚拟 dom
 如果更新后的虚拟 dom 和老的虚拟 dom 有差异，则更新真实 dom，否则不更新真实 dom
-useMemo 是做什么的，一言以蔽之，做性能优化用的，如果说类组件的性能优化的方法是 shouldComponentUpdate 和 PureComponent，那么给函数组件做性能优化的就是这个 useMemo。
+Partial 是做什么的，一言以蔽之，做性能优化用的，如果说类组件的性能优化的方法是 shouldComponentUpdate 和 PureComponent，那么给函数组件做性能优化的就是这个 useMemo。
 
 useMemo 怎么使用？它的输入参数有两个值，一个是某一个在渲染过程中被调用了的函数，另一个是一个变量，意思就是，只有当这个变量被调用的时候，这个函数才被执行，那么根据我们铺垫的知识，相应的，不会对虚拟 dom 进行更改，自然不会更改真实 dom。
 
